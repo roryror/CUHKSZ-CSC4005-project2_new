@@ -1,0 +1,18 @@
+# started on Fri Oct 31 13:54:18 2025
+
+
+ Performance counter stats for './src/naive ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+     1,080,639,074      cache-references                                              (66.65%)
+        22,984,526      cache-misses              #    2.127 % of all cache refs      (66.65%)
+    20,971,513,706      L1-dcache-loads                                               (66.67%)
+     1,080,199,262      L1-dcache-load-misses     #    5.15% of all L1-dcache accesses  (66.70%)
+     1,076,691,332      LLC-loads                                                     (66.68%)
+        22,035,357      LLC-load-misses           #    2.05% of all LL-cache accesses  (66.65%)
+
+      14.728164326 seconds time elapsed
+
+      14.679769000 seconds user
+       0.047999000 seconds sys
+
+

@@ -1,0 +1,18 @@
+# started on Fri Oct 31 13:54:42 2025
+
+
+ Performance counter stats for './src/openmp 32 256 ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+        21,103,428      cache-references                                              (65.02%)
+         3,430,512      cache-misses              #   16.256 % of all cache refs      (66.45%)
+     2,186,583,850      L1-dcache-loads                                               (68.01%)
+       133,335,491      L1-dcache-load-misses     #    6.10% of all L1-dcache accesses  (68.91%)
+         4,999,744      LLC-loads                                                     (67.19%)
+         1,298,612      LLC-load-misses           #   25.97% of all LL-cache accesses  (65.13%)
+
+       0.982281291 seconds time elapsed
+
+       1.977270000 seconds user
+       0.221484000 seconds sys
+
+

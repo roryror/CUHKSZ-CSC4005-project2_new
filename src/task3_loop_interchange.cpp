@@ -32,7 +32,37 @@ Matrix matrix_multiply_loop_interchange(const Matrix& matrix1,
 
     /**
      * Task 1 ~ 3: Improve memory locality with loop interchange
+     * Task 1: Use __restrict__ pointer for FMA
+     * Task 2: Use const pointers for read-only matrices
+     * Task 3: Change loop order from i-j-k to i-k-j for better cache locality
      */
+    
+    // Task 1 & 2: Pointer declarations
+    MAT_DATATYPE* __restrict__ result_data = result.getData();
+    const MAT_DATATYPE* const mat1_data = matrix1.getDataConst();
+    const MAT_DATATYPE* const mat2_data = matrix2.getDataConst();
+    
+    // Task 3: Loop interchange - change order from i-j-k to i-k-j
+    // Original: for i, for j, for k -> result(i,j) += mat1(i,k) * mat2(k,j)
+    // Interchanged: for i, for k, for j -> result(i,j) += mat1(i,k) * mat2(k,j)
+    // This improves cache locality because:
+    // - mat1_data[i * K + k] is accessed in inner loop (good locality)
+    // - mat2_data[k * N + j] is accessed with stride N, but j changes in inner loop (better than k changing)
+    for (size_t i = 0; i < M; ++i)
+    {
+        for (size_t k = 0; k < K; ++k)
+        {
+            // Cache mat1 element once per k iteration
+            const MAT_DATATYPE mat1_val = mat1_data[i * K + k];
+            // Now iterate j in inner loop for better cache efficiency
+            for (size_t j = 0; j < N; ++j)
+            {
+                const size_t result_idx = i * N + j;
+                // Access mat2(k, j) with j in inner loop is better than k in inner loop
+                result_data[result_idx] += mat1_val * mat2_data[k * N + j];
+            }
+        }
+    }
 
     return result;
 }

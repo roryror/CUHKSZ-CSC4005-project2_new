@@ -1,0 +1,20 @@
+# started on Fri Oct 31 13:53:44 2025
+
+
+ Performance counter stats for './src/loop_interchange ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+          1,519.28 msec task-clock                #    0.999 CPUs utilized          
+                 4      context-switches          #    2.633 /sec                   
+                 0      cpu-migrations            #    0.000 /sec                   
+             8,331      page-faults               #    5.484 K/sec                  
+     4,357,115,603      cycles                    #    2.868 GHz                    
+    13,511,840,490      instructions              #    3.10  insn per cycle         
+     2,336,636,803      branches                  #    1.538 G/sec                  
+         5,088,759      branch-misses             #    0.22% of all branches        
+
+       1.520193511 seconds time elapsed
+
+       1.496180000 seconds user
+       0.024002000 seconds sys
+
+

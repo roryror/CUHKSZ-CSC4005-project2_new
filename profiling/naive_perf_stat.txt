@@ -1,0 +1,20 @@
+# started on Fri Oct 31 13:53:05 2025
+
+
+ Performance counter stats for './src/naive ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+         13,895.83 msec task-clock                #    1.000 CPUs utilized          
+                31      context-switches          #    2.231 /sec                   
+                 1      cpu-migrations            #    0.072 /sec                   
+             8,332      page-faults               #  599.604 /sec                   
+    40,164,501,567      cycles                    #    2.890 GHz                    
+    66,139,767,249      instructions              #    1.65  insn per cycle         
+    15,224,839,362      branches                  #    1.096 G/sec                  
+         5,152,531      branch-misses             #    0.03% of all branches        
+
+      13.897383132 seconds time elapsed
+
+      13.868802000 seconds user
+       0.028001000 seconds sys
+
+

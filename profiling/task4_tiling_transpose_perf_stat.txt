@@ -1,0 +1,20 @@
+# started on Fri Oct 31 14:12:45 2025
+
+
+ Performance counter stats for './src/tiling_transpose 64 ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+          1,998.79 msec task-clock                #    1.000 CPUs utilized          
+                 5      context-switches          #    2.502 /sec                   
+                 0      cpu-migrations            #    0.000 /sec                   
+             8,379      page-faults               #    4.192 K/sec                  
+     5,742,655,914      cycles                    #    2.873 GHz                    
+    12,915,453,051      instructions              #    2.25  insn per cycle         
+     2,703,094,961      branches                  #    1.352 G/sec                  
+         4,938,883      branch-misses             #    0.18% of all branches        
+
+       1.999742341 seconds time elapsed
+
+       1.971669000 seconds user
+       0.028052000 seconds sys
+
+

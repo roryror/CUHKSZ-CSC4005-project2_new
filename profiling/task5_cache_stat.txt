@@ -1,0 +1,18 @@
+# started on Fri Oct 31 14:13:30 2025
+
+
+ Performance counter stats for './src/autovec 256 ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+         7,703,582      cache-references                                              (66.48%)
+         1,957,041      cache-misses              #   25.404 % of all cache refs      (66.48%)
+     2,299,778,931      L1-dcache-loads                                               (66.64%)
+       142,998,700      L1-dcache-load-misses     #    6.22% of all L1-dcache accesses  (66.97%)
+         1,447,512      LLC-loads                                                     (66.88%)
+           906,823      LLC-load-misses           #   62.65% of all LL-cache accesses  (66.55%)
+
+       1.218085982 seconds time elapsed
+
+       1.166038000 seconds user
+       0.052091000 seconds sys
+
+

@@ -7,13 +7,14 @@
 
 #include <stdexcept>
 #include <chrono>
+#include <algorithm>
 #include "matrix.hpp"
 
 /**
  * Matmul with Matrix Transposition, Serving as the utility function for blocks
  */
 void matrix_multiply_transpose(const Matrix& matrix1, const Matrix& matrix2,
-                               MAT_DATATYPE* result_data)
+                               MAT_DATATYPE* __restrict__ result_data)
 {
     if (matrix1.getCols() != matrix2.getRows())
     {
@@ -25,7 +26,39 @@ void matrix_multiply_transpose(const Matrix& matrix1, const Matrix& matrix2,
 
     /**
      * Refer Task 3: Matrix Transposition
+     * This function computes result += matrix1 * matrix2 using transpose method
      */
+    // Pointer declarations
+    const MAT_DATATYPE* const mat1_data = matrix1.getDataConst();
+    
+    // Create transpose of matrix2
+    Matrix matrix2_transpose(N, K);
+    const MAT_DATATYPE* const mat2_data = matrix2.getDataConst();
+    MAT_DATATYPE* __restrict__ mat2_transpose_data = matrix2_transpose.getData();
+    
+    // Perform transpose
+    for (size_t k = 0; k < K; ++k)
+    {
+        for (size_t j = 0; j < N; ++j)
+        {
+            mat2_transpose_data[j * K + k] = mat2_data[k * N + j];
+        }
+    }
+    
+    const MAT_DATATYPE* const mat2_transpose_data_const = matrix2_transpose.getDataConst();
+    
+    // Matrix multiplication with transposed matrix2
+    for (size_t i = 0; i < M; ++i)
+    {
+        for (size_t j = 0; j < N; ++j)
+        {
+            const size_t result_idx = i * N + j;
+            for (size_t k = 0; k < K; ++k)
+            {
+                result_data[result_idx] += mat1_data[i * K + k] * mat2_transpose_data_const[j * K + k];
+            }
+        }
+    }
 }
 
 /**
@@ -51,10 +84,69 @@ Matrix matrix_multiply_tiling(const Matrix& matrix1, const Matrix& matrix2,
 
     /**
      * TODO: tiled matmul
+     * Divide matrices into blocks and perform multiplication block by block
      */
-    // // Do matmul to blocks
-    // matrix_multiply_transpose(mat1_block_ik, mat2_block_kj,
-    //                             result_block_ij.getData());
+    
+    // Allocate block matrices (fixed size for simplicity, handle boundaries carefully)
+    Matrix mat1_block(block_size, block_size);
+    Matrix mat2_block(block_size, block_size);
+    Matrix result_block(block_size, block_size);
+    
+    // Outer loops: iterate over blocks
+    for (size_t i = 0; i < M; i += block_size)
+    {
+        const size_t i_block_size = std::min(block_size, M - i);
+        
+        for (size_t j = 0; j < N; j += block_size)
+        {
+            const size_t j_block_size = std::min(block_size, N - j);
+            
+            // Initialize result block to zero (for this i,j block)
+            for (size_t bi = 0; bi < i_block_size; ++bi)
+            {
+                for (size_t bj = 0; bj < j_block_size; ++bj)
+                {
+                    result_block(bi, bj) = 0.0;
+                }
+            }
+            
+            // Accumulate result from all k blocks
+            for (size_t k = 0; k < K; k += block_size)
+            {
+                const size_t k_block_size = std::min(block_size, K - k);
+                
+                // Load blocks from original matrices
+                matrix1.getBlock(mat1_block.getData(), i, k, block_size);
+                matrix2.getBlock(mat2_block.getData(), k, j, block_size);
+                
+                // Create temporary matrices with actual block sizes
+                Matrix mat1_block_temp(i_block_size, k_block_size);
+                Matrix mat2_block_temp(k_block_size, j_block_size);
+                
+                // Copy loaded data to temporary matrices
+                for (size_t bi = 0; bi < i_block_size; ++bi)
+                {
+                    for (size_t bk = 0; bk < k_block_size; ++bk)
+                    {
+                        mat1_block_temp(bi, bk) = mat1_block(bi, bk);
+                    }
+                }
+                for (size_t bk = 0; bk < k_block_size; ++bk)
+                {
+                    for (size_t bj = 0; bj < j_block_size; ++bj)
+                    {
+                        mat2_block_temp(bk, bj) = mat2_block(bk, bj);
+                    }
+                }
+                
+                // Perform block multiplication (result_block += mat1_block_temp * mat2_block_temp)
+                matrix_multiply_transpose(mat1_block_temp, mat2_block_temp, result_block.getData());
+            }
+            
+            // Store result block back to result matrix
+            result.setBlock(result_block.getData(), i, j, block_size);
+        }
+    }
 
     return result;
 }

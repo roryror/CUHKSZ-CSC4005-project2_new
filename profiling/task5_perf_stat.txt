@@ -1,0 +1,20 @@
+# started on Fri Oct 31 13:54:05 2025
+
+
+ Performance counter stats for './src/autovec 256 ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+          1,215.17 msec task-clock                #    0.999 CPUs utilized          
+                 0      context-switches          #    0.000 /sec                   
+                 0      cpu-migrations            #    0.000 /sec                   
+            23,121      page-faults               #   19.027 K/sec                  
+     3,339,916,784      cycles                    #    2.749 GHz                    
+     7,531,704,504      instructions              #    2.26  insn per cycle         
+     1,441,172,371      branches                  #    1.186 G/sec                  
+         4,106,269      branch-misses             #    0.28% of all branches        
+
+       1.216015739 seconds time elapsed
+
+       1.152112000 seconds user
+       0.064006000 seconds sys
+
+

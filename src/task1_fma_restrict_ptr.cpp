@@ -28,6 +28,23 @@ Matrix matrix_multiply_fma(const Matrix& matrix1, const Matrix& matrix2)
     /**
      * TODO: apply __restrict__ pointer for FMA
      */
+    // Get result matrix data pointer with __restrict__ qualifier
+    // This tells the compiler that result_data won't alias with other pointers
+    MAT_DATATYPE* __restrict__ result_data = result.getData();
+
+    // Perform matrix multiplication using pointer access
+    for (size_t i = 0; i < M; ++i)
+    {
+        for (size_t j = 0; j < N; ++j)
+        {
+            for (size_t k = 0; k < K; ++k)
+            {
+                // Direct pointer access with __restrict__ enables FMA optimization
+                // The compiler will generate vfmadd instruction instead of separate mul and add
+                result_data[i * N + j] += matrix1(i, k) * matrix2(k, j);
+            }
+        }
+    }
 
     return result;
 }

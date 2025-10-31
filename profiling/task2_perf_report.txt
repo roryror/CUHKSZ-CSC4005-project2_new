@@ -1,0 +1,212 @@
+Warning:
+Kernel address maps (/proc/{kallsyms,modules}) were restricted.
+
+Check /proc/sys/kernel/kptr_restrict before running 'perf record'.
+
+As no suitable kallsyms nor vmlinux was found, kernel samples
+can't be resolved.
+
+Samples in kernel modules can't be resolved as well.
+
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 20K of event 'cycles'
+# Event count (approx.): 14647422655
+#
+# Overhead  Command         Shared Object         Symbol                                                                                            
+# ........  ..............  ....................  ..................................................................................................
+#
+    82.16%  const_ptr_decl  const_ptr_decl        [.] matrix_multiply_const_ptr_decl
+     4.58%  const_ptr_decl  libc.so.6             [.] __GI_____strtod_l_internal
+     3.88%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::_M_extract_float
+     0.89%  const_ptr_decl  libc.so.6             [.] str_to_mpn.constprop.0
+     0.81%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::do_get
+     0.76%  const_ptr_decl  libc.so.6             [.] round_and_return
+     0.63%  const_ptr_decl  libc.so.6             [.] _int_free
+     0.62%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::istream::sentry::sentry
+     0.54%  const_ptr_decl  libc.so.6             [.] malloc
+     0.48%  const_ptr_decl  libc.so.6             [.] __mpn_lshift
+     0.38%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::istream::_M_extract<double>
+     0.37%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::string::push_back
+     0.34%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::__convert_to_v<double>
+     0.23%  const_ptr_decl  const_ptr_decl        [.] Matrix::loadFromFile
+     0.22%  const_ptr_decl  libc.so.6             [.] cfree@GLIBC_2.2.5
+     0.21%  const_ptr_decl  libc.so.6             [.] __strlen_evex
+     0.20%  const_ptr_decl  libc.so.6             [.] __mpn_construct_double
+     0.19%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::string::reserve
+     0.19%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::string::_Rep::_M_clone
+     0.16%  const_ptr_decl  libc.so.6             [.] __memmove_evex_unaligned_erms
+     0.09%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::string::_Rep::_S_create
+     0.08%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::locale::facet::_S_get_c_locale
+     0.08%  const_ptr_decl  libstdc++.so.6.0.30   [.] operator new
+     0.08%  const_ptr_decl  [unknown]             [k] 0xffffffffa34b9847
+     0.08%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x0000000000103520
+     0.07%  const_ptr_decl  libc.so.6             [.] __memset_evex_unaligned_erms
+     0.07%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000010352a
+     0.07%  const_ptr_decl  [unknown]             [k] 0xffffffffa34b9ebe
+     0.05%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb30
+     0.05%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000009f2e4
+     0.05%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000000a0d84
+     0.04%  const_ptr_decl  libc.so.6             [.] 0x0000000000028494
+     0.04%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::locale::id::_M_id
+     0.04%  const_ptr_decl  const_ptr_decl        [.] Matrix::isIdentical
+     0.04%  const_ptr_decl  [unknown]             [k] 0xffffffffa3c01247
+     0.03%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012b240
+     0.03%  const_ptr_decl  libstdc++.so.6.0.30   [.] operator delete
+     0.03%  const_ptr_decl  libc.so.6             [.] pthread_once@GLIBC_2.2.5
+     0.03%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012b263
+     0.03%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000009eb00
+     0.03%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000009f634
+     0.02%  const_ptr_decl  libc.so.6             [.] __strtod_l
+     0.02%  const_ptr_decl  libc.so.6             [.] __mpn_mul
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012b244
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x0000000000103505
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] std::string::_Rep::_M_destroy
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000009eba4
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000009f6b4
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000009e534
+     0.02%  const_ptr_decl  [unknown]             [k] 0xffffffffa3bcf2ee
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x0000000000103524
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000000a2220
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb16
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012faf6
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x0000000000103508
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012b24d
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000000a1994
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012b245
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x0000000000103504
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb23
+     0.02%  const_ptr_decl  libc.so.6             [.] 0x0000000000028624
+     0.02%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000000a12c4
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb2a
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012b274
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb43
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000000a05b4
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb0b
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000009f0d4
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000000a2224
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb50
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012faf4
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000009e8f4
+     0.01%  const_ptr_decl  const_ptr_decl        [.] 0x00000000000057c4
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012faf9
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb1d
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fafc
+     0.01%  const_ptr_decl  [unknown]             [k] 0xffffffffa31831c4
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb14
+     0.01%  const_ptr_decl  [unknown]             [k] 0xffffffffa2f3f512
+     0.01%  const_ptr_decl  [unknown]             [k] 0xffffffffa317dcae
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb39
+     0.01%  const_ptr_decl  libc.so.6             [.] __mpn_mul_1
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000001271be
+     0.01%  const_ptr_decl  [unknown]             [k] 0xffffffffa3c00be3
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb07
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000001271ba
+     0.01%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000001271b4
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa31f673e
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3c000c9
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa31f68c5
+     0.00%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb37
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2e02a0e
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3bce0d2
+     0.00%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012b242
+     0.00%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000000a0550
+     0.00%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb26
+     0.00%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb0e
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2f50767
+     0.00%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012b27a
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30c3cb1
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa345cb7a
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa31526cd
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa345cb42
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa318229f
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2f649fa
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30d0e09
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa310abbb
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa312f243
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30e9963
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffc104d80c
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30fb977
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffc02726c4
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa310cff1
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa31864d8
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2f1eead
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3118185
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30cf964
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3111f00
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa31180fe
+     0.00%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000009fb34
+     0.00%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012b25f
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30bf6b0
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3106ebb
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa310d013
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3bd22e5
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa310a6f9
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2fb49d0
+     0.00%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x00000000000a05b0
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa311f248
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa31305f1
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30d0e81
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa310aad7
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30e7ac5
+     0.00%  const_ptr_decl  libstdc++.so.6.0.30   [.] 0x000000000012fb34
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2f1edd5
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa31827ba
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa312a12b
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3104028
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa312e53b
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa318314d
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa34bd279
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa315280f
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa31078bb
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa317f340
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa312e5b7
+     0.00%  const_ptr_decl  ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.00%  const_ptr_decl  ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.00%  const_ptr_decl  ld-linux-x86-64.so.2  [.] _dl_new_object
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2f1ee0f
+     0.00%  const_ptr_decl  ld-linux-x86-64.so.2  [.] intel_check_word.constprop.0
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa310abff
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2e9ba53
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa310cc8a
+     0.00%  const_ptr_decl  ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.00%  const_ptr_decl  libc.so.6             [.] __memcmp_evex_movbe
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa312cc02
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30cf93e
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30e7ada
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa31067e3
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3bd22ec
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa31069b4
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa312c326
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3c01536
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2eeeeb8
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3c00be0
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2f3f97c
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30e660a
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa310c91b
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3103f0c
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3be140c
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa312cba3
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30d2809
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa3103f27
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30b69a0
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2f184eb
+     0.00%  perf-exec       [unknown]             [k] 0xffffffffa309ff51
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa30aac5c
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa34a334c
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2ea8c29
+     0.00%  perf-exec       [unknown]             [k] 0xffffffffa2ea8c29
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2e9bf24
+     0.00%  perf-exec       [unknown]             [k] 0xffffffffa2e9bf24
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2e9bf26
+     0.00%  perf-exec       [unknown]             [k] 0xffffffffa2e9bf28
+     0.00%  const_ptr_decl  [unknown]             [k] 0xffffffffa2e9bf28
+     0.00%  perf-exec       [unknown]             [k] 0xffffffffa2e9bf26
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

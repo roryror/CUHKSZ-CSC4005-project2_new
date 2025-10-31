@@ -1,0 +1,370 @@
+=========================================
+Performance Testing Results
+Matrix Size: 1024x1024
+Date: Fri Oct 31 02:07:24 PM UTC 2025
+=========================================
+
+=========================================
+1. Naive MatMul (-O2)
+=========================================
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 13190 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 12670 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 12940 milliseconds
+
+=========================================
+2. Task 1.1: FMA (__restrict__ ptr)
+=========================================
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 8595 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 8560 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 8705 milliseconds
+
+=========================================
+3. Task 1.2: FMA (standalone var)
+=========================================
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 8352 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 8353 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 8531 milliseconds
+
+=========================================
+4. Task 2: Const Ptr Declaration
+=========================================
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 4026 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 5051 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 4647 milliseconds
+
+=========================================
+5. Task 3.1: Matrix Transposition
+=========================================
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1482 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1500 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1500 milliseconds
+
+=========================================
+6. Task 3.2: Loop Interchange
+=========================================
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 649 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 650 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 653 milliseconds
+
+=========================================
+7. Task 4.1: Tiling + Transpose
+=========================================
+BLOCK_SIZE: 32
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1235 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1216 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1252 milliseconds
+
+BLOCK_SIZE: 64
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1135 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1122 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1112 milliseconds
+
+BLOCK_SIZE: 128
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1363 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1385 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1369 milliseconds
+
+BLOCK_SIZE: 256
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1448 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1435 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1443 milliseconds
+
+=========================================
+8. Task 4.2: Tiling + Loop Interchange
+=========================================
+BLOCK_SIZE: 32
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1068 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1063 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 1101 milliseconds
+
+BLOCK_SIZE: 64
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 931 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 930 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 939 milliseconds
+
+BLOCK_SIZE: 128
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 736 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 740 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 737 milliseconds
+
+BLOCK_SIZE: 256
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 680 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 703 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 696 milliseconds
+
+=========================================
+9. Task 5: Auto Vectorization
+=========================================
+BLOCK_SIZE: 64
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 487 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 489 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 493 milliseconds
+
+BLOCK_SIZE: 128
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 376 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 377 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 393 milliseconds
+
+BLOCK_SIZE: 256
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 346 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 344 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 344 milliseconds
+
+BLOCK_SIZE: 512
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 442 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 456 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 441 milliseconds
+
+=========================================
+10. Task 6: OpenMP Multi-Threading
+=========================================
+Number of cores: 1, BLOCK_SIZE: 256
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 450 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 444 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 445 milliseconds
+
+Number of cores: 2, BLOCK_SIZE: 256
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 229 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 230 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 232 milliseconds
+
+Number of cores: 4, BLOCK_SIZE: 256
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 124 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 121 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 125 milliseconds
+
+Number of cores: 8, BLOCK_SIZE: 256
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 82 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 71 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 69 milliseconds
+
+Number of cores: 16, BLOCK_SIZE: 256
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 63 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 67 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 74 milliseconds
+
+Number of cores: 32, BLOCK_SIZE: 256
+Iteration 1...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 70 milliseconds
+Iteration 2...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 49 milliseconds
+Iteration 3...
+M = 1024, N = 1024, K = 1024
+Verification: Passed
+Execution Time: 69 milliseconds
+
+=========================================
+Testing Complete!
+Results saved to: results/matmul_1024x1024_results.txt
+=========================================

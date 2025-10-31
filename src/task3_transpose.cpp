@@ -27,7 +27,48 @@ Matrix matrix_multiply_transpose(const Matrix& matrix1, const Matrix& matrix2)
 
     /**
      * Improve Memory locality by Matrix 2 Transposition
+     * Task 1: Use __restrict__ pointer for FMA
+     * Task 2: Use const pointers for read-only matrices
+     * Task 3: Transpose matrix2 to make memory access contiguous
      */
+    
+    // Task 1 & 2: Pointer declarations
+    MAT_DATATYPE* __restrict__ result_data = result.getData();
+    const MAT_DATATYPE* const mat1_data = matrix1.getDataConst();
+    
+    // Task 3: Create transpose of matrix2
+    // Transpose: matrix2_transpose(j, k) = matrix2(k, j)
+    Matrix matrix2_transpose(N, K);
+    const MAT_DATATYPE* const mat2_data = matrix2.getDataConst();
+    MAT_DATATYPE* __restrict__ mat2_transpose_data = matrix2_transpose.getData();
+    
+    // Perform transpose: matrix2_transpose(j, k) = matrix2(k, j)
+    for (size_t k = 0; k < K; ++k)
+    {
+        for (size_t j = 0; j < N; ++j)
+        {
+            mat2_transpose_data[j * K + k] = mat2_data[k * N + j];
+        }
+    }
+    
+    // Get const pointer to transposed matrix
+    const MAT_DATATYPE* const mat2_transpose_data_const = matrix2_transpose.getDataConst();
+    
+    // Matrix multiplication with transposed matrix2
+    // result(i, j) += matrix1(i, k) * matrix2_transpose(j, k)
+    // This makes all memory accesses contiguous
+    for (size_t i = 0; i < M; ++i)
+    {
+        for (size_t j = 0; j < N; ++j)
+        {
+            const size_t result_idx = i * N + j;
+            for (size_t k = 0; k < K; ++k)
+            {
+                // Contiguous access: mat1_data[i * K + k] and mat2_transpose_data_const[j * K + k]
+                result_data[result_idx] += mat1_data[i * K + k] * mat2_transpose_data_const[j * K + k];
+            }
+        }
+    }
 
     return result;
 }

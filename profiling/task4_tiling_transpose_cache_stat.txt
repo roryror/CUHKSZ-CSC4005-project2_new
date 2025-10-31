@@ -1,0 +1,18 @@
+# started on Fri Oct 31 14:13:15 2025
+
+
+ Performance counter stats for './src/tiling_transpose 64 ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+         5,310,167      cache-references                                              (66.58%)
+         2,487,021      cache-misses              #   46.835 % of all cache refs      (66.58%)
+     4,205,268,990      L1-dcache-loads                                               (66.61%)
+        67,588,494      L1-dcache-load-misses     #    1.61% of all L1-dcache accesses  (66.80%)
+         3,588,574      LLC-loads                                                     (66.80%)
+         1,573,509      LLC-load-misses           #   43.85% of all LL-cache accesses  (66.62%)
+
+       2.155271976 seconds time elapsed
+
+       2.127268000 seconds user
+       0.028043000 seconds sys
+
+

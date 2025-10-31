@@ -1,0 +1,253 @@
+Warning:
+Kernel address maps (/proc/{kallsyms,modules}) were restricted.
+
+Check /proc/sys/kernel/kptr_restrict before running 'perf record'.
+
+As no suitable kallsyms nor vmlinux was found, kernel samples
+can't be resolved.
+
+Samples in kernel modules can't be resolved as well.
+
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 55K of event 'cycles'
+# Event count (approx.): 39833265979
+#
+# Overhead  Command  Shared Object         Symbol                                                                                            
+# ........  .......  ....................  ..................................................................................................
+#
+    74.89%  naive    naive                 [.] matrix_multiply
+    13.20%  naive    naive                 [.] Matrix::operator()
+     5.49%  naive    naive                 [.] Matrix::operator()
+     1.72%  naive    libc.so.6             [.] __GI_____strtod_l_internal
+     1.26%  naive    libstdc++.so.6.0.30   [.] std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::_M_extract_float
+     0.36%  naive    libc.so.6             [.] str_to_mpn.constprop.0
+     0.26%  naive    libstdc++.so.6.0.30   [.] std::istream::sentry::sentry
+     0.25%  naive    libstdc++.so.6.0.30   [.] std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::do_get
+     0.24%  naive    libc.so.6             [.] round_and_return
+     0.17%  naive    libc.so.6             [.] _int_free
+     0.16%  naive    libstdc++.so.6.0.30   [.] std::string::push_back
+     0.16%  naive    libc.so.6             [.] __mpn_lshift
+     0.15%  naive    libc.so.6             [.] malloc
+     0.14%  naive    libstdc++.so.6.0.30   [.] std::istream::_M_extract<double>
+     0.12%  naive    libc.so.6             [.] cfree@GLIBC_2.2.5
+     0.10%  naive    libstdc++.so.6.0.30   [.] std::__convert_to_v<double>
+     0.09%  naive    libc.so.6             [.] __strlen_evex
+     0.07%  naive    naive                 [.] Matrix::loadFromFile
+     0.06%  naive    libc.so.6             [.] __memmove_evex_unaligned_erms
+     0.06%  naive    libstdc++.so.6.0.30   [.] std::string::reserve
+     0.05%  naive    libstdc++.so.6.0.30   [.] std::string::_Rep::_M_clone
+     0.04%  naive    libc.so.6             [.] __mpn_construct_double
+     0.04%  naive    libstdc++.so.6.0.30   [.] operator new
+     0.03%  naive    libstdc++.so.6.0.30   [.] 0x000000000010352a
+     0.03%  naive    libc.so.6             [.] __memset_evex_unaligned_erms
+     0.03%  naive    [unknown]             [k] 0xffffffffa34b9ebe
+     0.03%  naive    libstdc++.so.6.0.30   [.] std::locale::facet::_S_get_c_locale
+     0.03%  naive    libstdc++.so.6.0.30   [.] 0x0000000000103520
+     0.02%  naive    libstdc++.so.6.0.30   [.] std::string::_Rep::_S_create
+     0.02%  naive    libstdc++.so.6.0.30   [.] std::locale::id::_M_id
+     0.02%  naive    libc.so.6             [.] 0x0000000000028624
+     0.02%  naive    [unknown]             [k] 0xffffffffa34b9847
+     0.02%  naive    libstdc++.so.6.0.30   [.] 0x00000000000a0d84
+     0.02%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b267
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000009f6b4
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b240
+     0.01%  naive    naive                 [.] Matrix::isIdentical
+     0.01%  naive    [unknown]             [k] 0xffffffffa3bcf2ee
+     0.01%  naive    [unknown]             [k] 0xffffffffa3c01247
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000009eba4
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b263
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb35
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x00000000000a1994
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b245
+     0.01%  naive    libc.so.6             [.] 0x0000000000028494
+     0.01%  naive    libstdc++.so.6.0.30   [.] std::string::_Rep::_M_destroy
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x00000000000a05b4
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb03
+     0.01%  naive    libc.so.6             [.] pthread_once@GLIBC_2.2.5
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb1d
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b244
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x00000000001271b4
+     0.01%  naive    libstdc++.so.6.0.30   [.] operator delete
+     0.01%  naive    naive                 [.] 0x00000000000057c4
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000009fb34
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x00000000000a0550
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000009f0d4
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x00000000000a1234
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb4d
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012faf0
+     0.01%  naive    [unknown]             [k] 0xffffffffa318314d
+     0.01%  naive    libc.so.6             [.] 0x0000000000028620
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x0000000000103516
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000009f634
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb30
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x0000000000103508
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b276
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb20
+     0.01%  naive    [unknown]             [k] 0xffffffffa30c0049
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb37
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012faf6
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x0000000000103524
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb40
+     0.01%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb14
+     0.01%  naive    [unknown]             [k] 0xffffffffa2f22104
+     0.01%  naive    [unknown]             [k] 0xffffffffa31078bb
+     0.00%  naive    [unknown]             [k] 0xffffffffa2fb49e7
+     0.00%  naive    libc.so.6             [.] __mpn_mul_1
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000009eb00
+     0.00%  naive    libc.so.6             [.] __strtod_l
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x0000000000103505
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb50
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb43
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb2a
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb34
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x00000000000a2220
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012faf9
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x00000000001271be
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb23
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b26b
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b24d
+     0.00%  naive    [unknown]             [k] 0xffffffffa3be1283
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f03fef
+     0.00%  naive    [unknown]             [k] 0xffffffffa310cff1
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f0fcee
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f15d51
+     0.00%  naive    [unknown]             [k] 0xffffffffa31180fe
+     0.00%  naive    [unknown]             [k] 0xffffffffa30fb972
+     0.00%  naive    [unknown]             [k] 0xffffffffa310a85f
+     0.00%  naive    [unknown]             [k] 0xffffffffa312a12b
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000009f2e4
+     0.00%  naive    [unknown]             [k] 0xffffffffa317dcae
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x00000000000a12c4
+     0.00%  naive    [unknown]             [k] 0xffffffffa3c00be0
+     0.00%  naive    [unknown]             [k] 0xffffffffa30d0e81
+     0.00%  naive    [unknown]             [k] 0xffffffffa3be140c
+     0.00%  naive    [unknown]             [k] 0xffffffffa312c245
+     0.00%  naive    ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x00000000001271ba
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000010350e
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000009e534
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000009e8f4
+     0.00%  naive    [unknown]             [k] 0xffffffffa34534ee
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012faf8
+     0.00%  naive    [unknown]             [k] 0xffffffffa30c3bf9
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb0b
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb16
+     0.00%  naive    [unknown]             [k] 0xffffffffa31c4fce
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b274
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b242
+     0.00%  naive    [unknown]             [k] 0xffffffffa31f62e6
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb26
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012b27a
+     0.00%  naive    [unknown]             [k] 0xffffffffa30c0059
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x00000000000a05b0
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x0000000000103504
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f80470
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7ba0d
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f0b619
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb19
+     0.00%  naive    [unknown]             [k] 0xffffffffa2e9bf26
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f18b65
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x00000000000a12c0
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7b5d9
+     0.00%  naive    [unknown]             [k] 0xffffffffa310a789
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7e9d0
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7d0fa
+     0.00%  naive    [unknown]             [k] 0xffffffffa310d1a5
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7cee5
+     0.00%  naive    [unknown]             [k] 0xffffffffa2ecb9a4
+     0.00%  naive    [unknown]             [k] 0xffffffffa2e85cd9
+     0.00%  naive    [unknown]             [k] 0xffffffffa2ecbdf7
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f226c0
+     0.00%  naive    [unknown]             [k] 0xffffffffa2e50db1
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7b5c5
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f3a1bc
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f649f5
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f34032
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7e9f3
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f3400d
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7c22d
+     0.00%  naive    [unknown]             [k] 0xffffffffa2ecbe36
+     0.00%  naive    [unknown]             [k] 0xffffffffa2e8f6b9
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f1ef8d
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7c271
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f15adb
+     0.00%  naive    [unknown]             [k] 0xffffffffa2fb49ee
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7ea79
+     0.00%  naive    [unknown]             [k] 0xffffffffa3106825
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f22003
+     0.00%  naive    [unknown]             [k] 0xffffffffa317d76b
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f21a00
+     0.00%  naive    libc.so.6             [.] __mpn_mul
+     0.00%  naive    [unknown]             [k] 0xffffffffa3bd22c1
+     0.00%  naive    [unknown]             [k] 0xffffffffa2ecbd29
+     0.00%  naive    [unknown]             [k] 0xffffffffa3184182
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f7cf64
+     0.00%  naive    [unknown]             [k] 0xffffffffa31831c4
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f0ea32
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f74736
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f18b92
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f341ba
+     0.00%  naive    [unknown]             [k] 0xffffffffa2fb4e60
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f68448
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f16cf4
+     0.00%  naive    naive                 [.] std::__detail::_Compiler<std::__cxx11::regex_traits<char> >::_M_atom
+     0.00%  naive    [unknown]             [k] 0xffffffffa312f41b
+     0.00%  naive    libstdc++.so.6.0.30   [.] 0x000000000012fb39
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f1eeed
+     0.00%  naive    [unknown]             [k] 0xffffffffa3182a80
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f22135
+     0.00%  naive    [unknown]             [k] 0xffffffffa3c00be3
+     0.00%  naive    [unknown]             [k] 0xffffffffa30fb90b
+     0.00%  naive    [unknown]             [k] 0xffffffffa2fb49e2
+     0.00%  naive    [unknown]             [k] 0xffffffffa312a52a
+     0.00%  naive    [unknown]             [k] 0xffffffffa317aded
+     0.00%  naive    [unknown]             [k] 0xffffffffa3bd22ec
+     0.00%  naive    [unknown]             [k] 0xffffffffa313072b
+     0.00%  naive    [unknown]             [k] 0xffffffffa317dc99
+     0.00%  naive    [unknown]             [k] 0xffffffffa316d993
+     0.00%  naive    [unknown]             [k] 0xffffffffa3181329
+     0.00%  naive    [unknown]             [k] 0xffffffffa3151b36
+     0.00%  naive    [unknown]             [k] 0xffffffffa3bd22c6
+     0.00%  naive    [unknown]             [k] 0xffffffffa311f248
+     0.00%  naive    [unknown]             [k] 0xffffffffa316d966
+     0.00%  naive    [unknown]             [k] 0xffffffffa31045ba
+     0.00%  naive    [unknown]             [k] 0xffffffffa30d11ff
+     0.00%  naive    [unknown]             [k] 0xffffffffa3129e09
+     0.00%  naive    [unknown]             [k] 0xffffffffa312cc02
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f33a84
+     0.00%  naive    [unknown]             [k] 0xffffffffa30a05b9
+     0.00%  naive    ld-linux-x86-64.so.2  [.] dl_main
+     0.00%  naive    [unknown]             [k] 0xffffffffa30bf890
+     0.00%  naive    [unknown]             [k] 0xffffffffa31c4fac
+     0.00%  naive    ld-linux-x86-64.so.2  [.] strcmp
+     0.00%  naive    [unknown]             [k] 0xffffffffa31831c5
+     0.00%  naive    [unknown]             [k] 0xffffffffa3181299
+     0.00%  naive    [unknown]             [k] 0xffffffffa3c0120b
+     0.00%  naive    [unknown]             [k] 0xffffffffa312f22d
+     0.00%  naive    [unknown]             [k] 0xffffffffa310d17a
+     0.00%  naive    [unknown]             [k] 0xffffffffa3183522
+     0.00%  naive    [unknown]             [k] 0xffffffffa312cb8a
+     0.00%  naive    [unknown]             [k] 0xffffffffa31812d2
+     0.00%  naive    [unknown]             [k] 0xffffffffa317acb5
+     0.00%  naive    [unknown]             [k] 0xffffffffa317b3d6
+     0.00%  naive    [unknown]             [k] 0xffffffffa317b3e6
+     0.00%  naive    [unknown]             [k] 0xffffffffa34ac084
+     0.00%  naive    [unknown]             [k] 0xffffffffa2f74780
+     0.00%  perf-ex  [unknown]             [k] 0xffffffffa309ff00
+     0.00%  naive    [unknown]             [k] 0xffffffffa34ba8fc
+     0.00%  naive    [unknown]             [k] 0xffffffffa2ea8c29
+     0.00%  perf-ex  [unknown]             [k] 0xffffffffa2ea8c29
+     0.00%  naive    [unknown]             [k] 0xffffffffa2e9bf24
+     0.00%  perf-ex  [unknown]             [k] 0xffffffffa2e9bf24
+     0.00%  naive    [unknown]             [k] 0xffffffffa2e9bf28
+     0.00%  perf-ex  [unknown]             [k] 0xffffffffa2e9bf28
+     0.00%  perf-ex  [unknown]             [k] 0xffffffffa2e9bf26
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

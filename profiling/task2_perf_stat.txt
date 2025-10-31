@@ -1,0 +1,20 @@
+# started on Fri Oct 31 13:53:37 2025
+
+
+ Performance counter stats for './src/const_ptr_decl ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+          4,844.97 msec task-clock                #    1.000 CPUs utilized          
+                 8      context-switches          #    1.651 /sec                   
+                 0      cpu-migrations            #    0.000 /sec                   
+             8,332      page-faults               #    1.720 K/sec                  
+    13,972,387,411      cycles                    #    2.884 GHz                    
+    13,517,625,591      instructions              #    0.97  insn per cycle         
+     2,337,525,532      branches                  #  482.464 M/sec                  
+         5,125,741      branch-misses             #    0.22% of all branches        
+
+       4.845934303 seconds time elapsed
+
+       4.817883000 seconds user
+       0.028010000 seconds sys
+
+

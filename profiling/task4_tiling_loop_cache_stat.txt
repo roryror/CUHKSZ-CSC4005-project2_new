@@ -1,0 +1,18 @@
+# started on Fri Oct 31 14:13:22 2025
+
+
+ Performance counter stats for './src/tiling_loop_interchange 128 ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+         7,435,644      cache-references                                              (66.50%)
+         2,185,048      cache-misses              #   29.386 % of all cache refs      (66.50%)
+     3,999,237,569      L1-dcache-loads                                               (66.70%)
+       148,078,878      L1-dcache-load-misses     #    3.70% of all L1-dcache accesses  (66.94%)
+         2,392,764      LLC-loads                                                     (66.80%)
+           938,692      LLC-load-misses           #   39.23% of all LL-cache accesses  (66.55%)
+
+       1.624859483 seconds time elapsed
+
+       1.596891000 seconds user
+       0.028015000 seconds sys
+
+

@@ -1,0 +1,237 @@
+Warning:
+Kernel address maps (/proc/{kallsyms,modules}) were restricted.
+
+Check /proc/sys/kernel/kptr_restrict before running 'perf record'.
+
+As no suitable kallsyms nor vmlinux was found, kernel samples
+can't be resolved.
+
+Samples in kernel modules can't be resolved as well.
+
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 4K of event 'cycles'
+# Event count (approx.): 3399690532
+#
+# Overhead  Command  Shared Object         Symbol                                                                                            
+# ........  .......  ....................  ..................................................................................................
+#
+    20.02%  autovec  autovec               [.] matrix_multiply_loop_reorder
+    19.71%  autovec  libc.so.6             [.] __GI_____strtod_l_internal
+    16.02%  autovec  libstdc++.so.6.0.30   [.] std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::_M_extract_float
+     4.34%  autovec  libc.so.6             [.] str_to_mpn.constprop.0
+     3.11%  autovec  libstdc++.so.6.0.30   [.] std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::do_get
+     2.92%  autovec  libstdc++.so.6.0.30   [.] std::istream::sentry::sentry
+     2.91%  autovec  libc.so.6             [.] round_and_return
+     1.97%  autovec  libstdc++.so.6.0.30   [.] std::string::push_back
+     1.93%  autovec  autovec               [.] matrix_multiply_autovec
+     1.82%  autovec  libc.so.6             [.] _int_free
+     1.72%  autovec  libc.so.6             [.] __mpn_lshift
+     1.70%  autovec  libc.so.6             [.] malloc
+     1.67%  autovec  libstdc++.so.6.0.30   [.] std::istream::_M_extract<double>
+     1.46%  autovec  autovec               [.] Matrix::operator()
+     1.29%  autovec  libc.so.6             [.] __memmove_evex_unaligned_erms
+     1.25%  autovec  libstdc++.so.6.0.30   [.] std::__convert_to_v<double>
+     1.24%  autovec  autovec               [.] Matrix::loadFromFile
+     1.11%  autovec  libc.so.6             [.] __memset_evex_unaligned_erms
+     1.08%  autovec  libstdc++.so.6.0.30   [.] std::string::reserve
+     0.92%  autovec  libc.so.6             [.] cfree@GLIBC_2.2.5
+     0.69%  autovec  libc.so.6             [.] __mpn_construct_double
+     0.68%  autovec  libstdc++.so.6.0.30   [.] std::string::_Rep::_M_clone
+     0.66%  autovec  libc.so.6             [.] __strlen_evex
+     0.55%  autovec  [unknown]             [k] 0xffffffffa34b9847
+     0.41%  autovec  [unknown]             [k] 0xffffffffa34b9ebe
+     0.35%  autovec  libstdc++.so.6.0.30   [.] 0x0000000000103520
+     0.34%  autovec  libstdc++.so.6.0.30   [.] 0x000000000010352a
+     0.27%  autovec  libstdc++.so.6.0.30   [.] std::string::_Rep::_S_create
+     0.26%  autovec  [unknown]             [k] 0xffffffffa3c01247
+     0.23%  autovec  libstdc++.so.6.0.30   [.] operator new
+     0.21%  autovec  libstdc++.so.6.0.30   [.] std::locale::facet::_S_get_c_locale
+     0.19%  autovec  libc.so.6             [.] __mpn_mul
+     0.18%  autovec  [unknown]             [k] 0xffffffffa3bcf2ee
+     0.15%  autovec  libstdc++.so.6.0.30   [.] 0x000000000009e534
+     0.15%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b263
+     0.15%  autovec  libstdc++.so.6.0.30   [.] 0x000000000009f0d4
+     0.15%  autovec  libstdc++.so.6.0.30   [.] 0x00000000000a0d84
+     0.15%  autovec  libstdc++.so.6.0.30   [.] operator delete
+     0.15%  autovec  libstdc++.so.6.0.30   [.] 0x000000000009fb34
+     0.15%  autovec  libstdc++.so.6.0.30   [.] std::locale::id::_M_id
+     0.13%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012faf6
+     0.13%  autovec  libstdc++.so.6.0.30   [.] 0x0000000000103524
+     0.13%  autovec  libstdc++.so.6.0.30   [.] std::string::_Rep::_M_destroy
+     0.13%  autovec  libstdc++.so.6.0.30   [.] 0x0000000000103508
+     0.13%  autovec  autovec               [.] Matrix::isIdentical
+     0.12%  autovec  libstdc++.so.6.0.30   [.] 0x000000000009eb00
+     0.12%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b274
+     0.11%  autovec  libc.so.6             [.] 0x0000000000028624
+     0.11%  autovec  autovec               [.] 0x00000000000057c4
+     0.11%  autovec  libstdc++.so.6.0.30   [.] 0x00000000000a05b4
+     0.11%  autovec  libc.so.6             [.] 0x0000000000028620
+     0.09%  autovec  libc.so.6             [.] __strtod_l
+     0.09%  autovec  autovec               [.] Matrix::setBlock
+     0.08%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb0b
+     0.08%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb30
+     0.08%  autovec  libstdc++.so.6.0.30   [.] 0x0000000000103504
+     0.08%  autovec  libstdc++.so.6.0.30   [.] 0x000000000009e8f4
+     0.08%  autovec  libstdc++.so.6.0.30   [.] 0x00000000000a0550
+     0.08%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb43
+     0.08%  autovec  libstdc++.so.6.0.30   [.] 0x000000000009f2e4
+     0.08%  autovec  libc.so.6             [.] pthread_once@GLIBC_2.2.5
+     0.08%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b24d
+     0.08%  autovec  libstdc++.so.6.0.30   [.] 0x000000000009f6b4
+     0.06%  autovec  libstdc++.so.6.0.30   [.] 0x000000000009eba4
+     0.06%  autovec  libstdc++.so.6.0.30   [.] 0x00000000000a1994
+     0.06%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b245
+     0.06%  autovec  libstdc++.so.6.0.30   [.] 0x00000000000a2220
+     0.06%  autovec  libstdc++.so.6.0.30   [.] 0x00000000001271be
+     0.06%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fafc
+     0.06%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb39
+     0.06%  autovec  libstdc++.so.6.0.30   [.] 0x000000000010350e
+     0.05%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012faf0
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x00000000000a1234
+     0.04%  autovec  libc.so.6             [.] 0x0000000000028494
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b240
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x000000000009f634
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x00000000001271b4
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb34
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb35
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb16
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x00000000000a2224
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b254
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb19
+     0.04%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb07
+     0.04%  autovec  [unknown]             [k] 0xffffffffa317d76f
+     0.04%  autovec  [unknown]             [k] 0xffffffffa3182a80
+     0.04%  autovec  [unknown]             [k] 0xffffffffa3107ae7
+     0.04%  autovec  [unknown]             [k] 0xffffffffa30e7ada
+     0.04%  autovec  [unknown]             [k] 0xffffffffa30cf7c1
+     0.04%  autovec  [unknown]             [k] 0xffffffffa317dcca
+     0.02%  autovec  libc.so.6             [.] read
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b244
+     0.02%  autovec  [unknown]             [k] 0xffffffffa345ca60
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x0000000000103505
+     0.02%  autovec  [unknown]             [k] 0xffffffffa2f7e3e1
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x00000000000a05b0
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012faf4
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b267
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3c01910
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb37
+     0.02%  autovec  [unknown]             [k] 0xffffffffa319fa30
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b26b
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb40
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb2a
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3bce0c0
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000010352e
+     0.02%  autovec  [unknown]             [k] 0xffffffffa317dca7
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30c0049
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb00
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb23
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x00000000000a12c4
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x0000000000103516
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x00000000001271ba
+     0.02%  autovec  [unknown]             [k] 0xffffffffa34b6c3c
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b242
+     0.02%  autovec  [unknown]             [k] 0xffffffffa31c64ec
+     0.02%  autovec  libc.so.6             [.] __mpn_mul_1
+     0.02%  autovec  [unknown]             [k] 0xffffffffa345cb7a
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30c00b4
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x00000000000a0554
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b246
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb1d
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3c01583
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30c0059
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012b27a
+     0.02%  autovec  [unknown]             [k] 0xffffffffa310c9e0
+     0.02%  autovec  [unknown]             [k] 0xffffffffa317dcae
+     0.02%  autovec  [unknown]             [k] 0xffffffffa312f421
+     0.02%  autovec  [unknown]             [k] 0xffffffffa317d734
+     0.02%  autovec  [unknown]             [k] 0xffffffffa31821ec
+     0.02%  autovec  [unknown]             [k] 0xffffffffa312f11c
+     0.02%  autovec  [unknown]             [k] 0xffffffffa312c36f
+     0.02%  autovec  libstdc++.so.6.0.30   [.] 0x000000000012fb47
+     0.02%  autovec  [unknown]             [k] 0xffffffffa2fb49d0
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3c011c4
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30e9ec2
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3c011c1
+     0.02%  autovec  [unknown]             [k] 0xffffffffa311f248
+     0.02%  autovec  [unknown]             [k] 0xffffffffa318676d
+     0.02%  autovec  [unknown]             [k] 0xffffffffa311f254
+     0.02%  autovec  [unknown]             [k] 0xffffffffa2ea4b99
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30d0eba
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30d0e81
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3152725
+     0.02%  autovec  [unknown]             [k] 0xffffffffa2f18823
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30481e0
+     0.02%  autovec  [unknown]             [k] 0xffffffffa38a1020
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3bd2914
+     0.02%  autovec  [unknown]             [k] 0xffffffffa2e50dcd
+     0.02%  autovec  [unknown]             [k] 0xffffffffa310ab9e
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3c00be0
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3152435
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3c0120b
+     0.02%  autovec  [unknown]             [k] 0xffffffffa2fb4a22
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30c163d
+     0.02%  autovec  [unknown]             [k] 0xffffffffa310d11f
+     0.02%  autovec  [unknown]             [k] 0xffffffffa309ff15
+     0.02%  autovec  [unknown]             [k] 0xffffffffa310d162
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30d28a9
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3181299
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3103f20
+     0.02%  autovec  [unknown]             [k] 0xffffffffa317b090
+     0.02%  autovec  [unknown]             [k] 0xffffffffa2f74736
+     0.02%  autovec  [unknown]             [k] 0xffffffffa317d76b
+     0.02%  autovec  [unknown]             [k] 0xffffffffa2f3f512
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3182788
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3130656
+     0.02%  autovec  [unknown]             [k] 0xffffffffa310cc7f
+     0.02%  autovec  [unknown]             [k] 0xffffffffa31846f5
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3c01536
+     0.02%  autovec  [unknown]             [k] 0xffffffffa31831c4
+     0.02%  autovec  [unknown]             [k] 0xffffffffa2ecbe36
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30d11d1
+     0.02%  autovec  [unknown]             [k] 0xffffffffa312a7b2
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3182a96
+     0.02%  autovec  [unknown]             [k] 0xffffffffa334ac95
+     0.02%  autovec  [unknown]             [k] 0xffffffffa310c95f
+     0.02%  autovec  [unknown]             [k] 0xffffffffa31067f3
+     0.02%  autovec  [unknown]             [k] 0xffffffffa2f649fa
+     0.02%  autovec  [unknown]             [k] 0xffffffffa31078bb
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3140c2c
+     0.02%  autovec  [unknown]             [k] 0xffffffffa312cc02
+     0.02%  autovec  [unknown]             [k] 0xffffffffa30d2891
+     0.02%  autovec  [unknown]             [k] 0xffffffffa310cc48
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3103f0c
+     0.02%  autovec  [unknown]             [k] 0xffffffffa318415d
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3bd28b0
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3111f0b
+     0.02%  autovec  [unknown]             [k] 0xffffffffa3c0120a
+     0.02%  autovec  [unknown]             [k] 0xffffffffa309ff29
+     0.01%  autovec  [unknown]             [k] 0xffffffffa30cf7f1
+     0.01%  autovec  [unknown]             [k] 0xffffffffa31627c0
+     0.01%  autovec  ld-linux-x86-64.so.2  [.] get_common_cache_info.constprop.0
+     0.01%  autovec  ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.01%  autovec  ld-linux-x86-64.so.2  [.] check_match
+     0.01%  autovec  ld-linux-x86-64.so.2  [.] strcmp
+     0.01%  autovec  [unknown]             [k] 0xffffffffa2f649f5
+     0.01%  autovec  [unknown]             [k] 0xffffffffa30fb97d
+     0.01%  autovec  [unknown]             [k] 0xffffffffa3bdb9f9
+     0.01%  autovec  [unknown]             [k] 0xffffffffa3c00be4
+     0.01%  autovec  [unknown]             [k] 0xffffffffa2f6a72e
+     0.01%  autovec  [unknown]             [k] 0xffffffffa2f3f97c
+     0.01%  autovec  [unknown]             [k] 0xffffffffa30e9e97
+     0.01%  autovec  [unknown]             [k] 0xffffffffa2fb4a0f
+     0.01%  autovec  [unknown]             [k] 0xffffffffa30cf7bb
+     0.01%  autovec  [unknown]             [k] 0xffffffffa311373a
+     0.00%  perf-ex  [unknown]             [k] 0xffffffffa3c01870
+     0.00%  perf-ex  [unknown]             [k] 0xffffffffa2ea8c21
+     0.00%  perf-ex  [unknown]             [k] 0xffffffffa2e9bf24
+     0.00%  perf-ex  [unknown]             [k] 0xffffffffa2e9bf28
+     0.00%  perf-ex  [unknown]             [k] 0xffffffffa2e9bf26
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

@@ -1,0 +1,20 @@
+# started on Fri Oct 31 13:54:09 2025
+
+
+ Performance counter stats for './src/openmp 32 256 ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+          1,973.09 msec task-clock                #    2.107 CPUs utilized          
+               890      context-switches          #  451.069 /sec                   
+                 4      cpu-migrations            #    2.027 /sec                   
+            23,284      page-faults               #   11.801 K/sec                  
+     4,402,988,162      cycles                    #    2.232 GHz                    
+     7,684,583,587      instructions              #    1.75  insn per cycle         
+     1,486,247,138      branches                  #  753.259 M/sec                  
+         4,225,167      branch-misses             #    0.28% of all branches        
+
+       0.936575418 seconds time elapsed
+
+       1.752936000 seconds user
+       0.226672000 seconds sys
+
+

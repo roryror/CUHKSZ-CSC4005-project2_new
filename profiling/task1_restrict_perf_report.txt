@@ -1,0 +1,227 @@
+Warning:
+Kernel address maps (/proc/{kallsyms,modules}) were restricted.
+
+Check /proc/sys/kernel/kptr_restrict before running 'perf record'.
+
+As no suitable kallsyms nor vmlinux was found, kernel samples
+can't be resolved.
+
+Samples in kernel modules can't be resolved as well.
+
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 40K of event 'cycles'
+# Event count (approx.): 28897815188
+#
+# Overhead  Command       Shared Object         Symbol                                                                                            
+# ........  ............  ....................  ..................................................................................................
+#
+    76.26%  fma_restrict  fma_restrict          [.] matrix_multiply_fma
+    14.94%  fma_restrict  fma_restrict          [.] Matrix::operator()
+     2.32%  fma_restrict  libc.so.6             [.] __GI_____strtod_l_internal
+     1.83%  fma_restrict  libstdc++.so.6.0.30   [.] std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::_M_extract_float
+     0.50%  fma_restrict  libc.so.6             [.] str_to_mpn.constprop.0
+     0.34%  fma_restrict  libstdc++.so.6.0.30   [.] std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::do_get
+     0.34%  fma_restrict  libc.so.6             [.] round_and_return
+     0.31%  fma_restrict  libstdc++.so.6.0.30   [.] std::istream::sentry::sentry
+     0.26%  fma_restrict  libc.so.6             [.] malloc
+     0.24%  fma_restrict  libc.so.6             [.] _int_free
+     0.21%  fma_restrict  libstdc++.so.6.0.30   [.] std::string::push_back
+     0.20%  fma_restrict  libc.so.6             [.] __mpn_lshift
+     0.20%  fma_restrict  libc.so.6             [.] cfree@GLIBC_2.2.5
+     0.18%  fma_restrict  libstdc++.so.6.0.30   [.] std::__convert_to_v<double>
+     0.17%  fma_restrict  libstdc++.so.6.0.30   [.] std::istream::_M_extract<double>
+     0.09%  fma_restrict  libc.so.6             [.] __strlen_evex
+     0.09%  fma_restrict  libstdc++.so.6.0.30   [.] std::string::reserve
+     0.08%  fma_restrict  fma_restrict          [.] Matrix::loadFromFile
+     0.07%  fma_restrict  libc.so.6             [.] __mpn_construct_double
+     0.07%  fma_restrict  libstdc++.so.6.0.30   [.] std::string::_Rep::_M_clone
+     0.06%  fma_restrict  libc.so.6             [.] __memmove_evex_unaligned_erms
+     0.05%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012b24d
+     0.05%  fma_restrict  libc.so.6             [.] __memset_evex_unaligned_erms
+     0.05%  fma_restrict  libstdc++.so.6.0.30   [.] std::locale::id::_M_id
+     0.04%  fma_restrict  [unknown]             [k] 0xffffffffa34b9ebe
+     0.04%  fma_restrict  libstdc++.so.6.0.30   [.] std::locale::facet::_S_get_c_locale
+     0.04%  fma_restrict  [unknown]             [k] 0xffffffffa34b9847
+     0.04%  fma_restrict  libstdc++.so.6.0.30   [.] operator new
+     0.03%  fma_restrict  libstdc++.so.6.0.30   [.] std::string::_Rep::_S_create
+     0.02%  fma_restrict  libc.so.6             [.] __mpn_mul
+     0.02%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000000a2220
+     0.02%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012b267
+     0.02%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000010352a
+     0.02%  fma_restrict  libstdc++.so.6.0.30   [.] 0x0000000000103520
+     0.02%  fma_restrict  [unknown]             [k] 0xffffffffa31180fe
+     0.02%  fma_restrict  [unknown]             [k] 0xffffffffa3bcf2ee
+     0.02%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb35
+     0.02%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000000a0550
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] operator delete
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012faf9
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012b245
+     0.01%  fma_restrict  libc.so.6             [.] pthread_once@GLIBC_2.2.5
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009eba4
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb1d
+     0.01%  fma_restrict  fma_restrict          [.] Matrix::isIdentical
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000000a0d84
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009f0d4
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009e534
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000000a12c4
+     0.01%  fma_restrict  libc.so.6             [.] 0x0000000000028494
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb4d
+     0.01%  fma_restrict  [unknown]             [k] 0xffffffffa3c01247
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x0000000000103524
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012b276
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] std::string::_Rep::_M_destroy
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000000a1234
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012faf0
+     0.01%  fma_restrict  libc.so.6             [.] __strtod_l
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x0000000000103508
+     0.01%  fma_restrict  [unknown]             [k] 0xffffffffa2e8f6b9
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009e8f4
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009fb34
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009e8f0
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000010352e
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009f2e4
+     0.01%  fma_restrict  fma_restrict          [.] 0x00000000000057c4
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000000a1994
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012b263
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb07
+     0.01%  fma_restrict  [unknown]             [k] 0xffffffffa30c0059
+     0.01%  fma_restrict  libc.so.6             [.] 0x0000000000028624
+     0.01%  fma_restrict  [unknown]             [k] 0xffffffffa2f7e9f3
+     0.01%  fma_restrict  [unknown]             [k] 0xffffffffa2f0b619
+     0.01%  fma_restrict  [unknown]             [k] 0xffffffffa2f908b8
+     0.01%  fma_restrict  [unknown]             [k] 0xffffffffa2f7ba0d
+     0.01%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012b26b
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012b242
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa30c0049
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012b244
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012faf6
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb03
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb19
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009eb00
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000000a05b4
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000001271b4
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f226c0
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3be140c
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa30cf7bb
+     0.00%  fma_restrict  libc.so.6             [.] 0x0000000000028620
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa31078bb
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2fb49e7
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb2a
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012b240
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x0000000000103504
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009f634
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb14
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000000a0554
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb0e
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb2d
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009e770
+     0.00%  fma_restrict  libc.so.6             [.] __mpn_mul_1
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa30d148c
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012faf4
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa319cea1
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa31c64ec
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000000a05b0
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x00000000001271c2
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012b25f
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3c01905
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f189a4
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f8fded
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2ecbd29
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f34150
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa38a1020
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f2199f
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f3d1c9
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2fb4eca
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f03fdf
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f33a84
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f6a720
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f18fd5
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa30a4fb0
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f6ab9e
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f20672
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f80475
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f68b95
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3c00225
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f22104
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3118000
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f0fcee
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa30a8476
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f15d51
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f16089
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f18b65
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000009f6b4
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f7c1d0
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2feb803
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f34126
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fafc
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f7c0d0
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3048163
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f68448
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2ecbe36
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2fb49d9
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2ecbe25
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x0000000000103505
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3be12c4
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f3ceaa
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012fb23
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa311de75
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa30d0e5d
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2fb4e99
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa312a053
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa312f428
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa317d76f
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] 0x000000000012faf8
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa312c245
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa31841b0
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa312c326
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa30cf920
+     0.00%  fma_restrict  fma_restrict          [.] std::__cxx11::regex_traits<char>::isctype
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa318297c
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa317dc99
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa31f68f2
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2fb4a1c
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa31812f2
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa318314d
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f649f5
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa312a12b
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa317d73b
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa311f240
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3129d5d
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3182296
+     0.00%  fma_restrict  ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.00%  fma_restrict  ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3c0190b
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa319cf7a
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa30bf6db
+     0.00%  fma_restrict  ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2ea8c2c
+     0.00%  fma_restrict  libstdc++.so.6.0.30   [.] std::locale::_Impl::_M_install_facet
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3130706
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa30d0e81
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2fb49e5
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa317d73f
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3182780
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3183157
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa317dcae
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f6a777
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3103f24
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa3182276
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2ea4d41
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa34abfcf
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2f02b0b
+     0.00%  perf-exec     [unknown]             [k] 0xffffffffa309ec8b
+     0.00%  perf-exec     [unknown]             [k] 0xffffffffa2ea8c29
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2e9bf24
+     0.00%  perf-exec     [unknown]             [k] 0xffffffffa2e9bf24
+     0.00%  perf-exec     [unknown]             [k] 0xffffffffa2e9bf28
+     0.00%  fma_restrict  [unknown]             [k] 0xffffffffa2e9bf26
+     0.00%  perf-exec     [unknown]             [k] 0xffffffffa2e9bf26
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

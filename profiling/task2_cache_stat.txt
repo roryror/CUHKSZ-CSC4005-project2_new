@@ -1,0 +1,18 @@
+# started on Fri Oct 31 14:13:06 2025
+
+
+ Performance counter stats for './src/const_ptr_decl ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+     1,079,291,004      cache-references                                              (66.66%)
+        17,008,870      cache-misses              #    1.576 % of all cache refs      (66.66%)
+     3,793,849,220      L1-dcache-loads                                               (66.66%)
+     1,106,614,054      L1-dcache-load-misses     #   29.17% of all L1-dcache accesses  (66.66%)
+     1,074,415,972      LLC-loads                                                     (66.68%)
+        16,467,101      LLC-load-misses           #    1.53% of all LL-cache accesses  (66.67%)
+
+       5.160205538 seconds time elapsed
+
+       5.128144000 seconds user
+       0.032000000 seconds sys
+
+

@@ -1,0 +1,20 @@
+# started on Fri Oct 31 14:12:40 2025
+
+
+ Performance counter stats for './src/transpose ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+          2,358.61 msec task-clock                #    1.000 CPUs utilized          
+                 5      context-switches          #    2.120 /sec                   
+                 1      cpu-migrations            #    0.424 /sec                   
+            10,380      page-faults               #    4.401 K/sec                  
+     6,774,119,833      cycles                    #    2.872 GHz                    
+    12,453,995,345      instructions              #    1.84  insn per cycle         
+     2,339,445,858      branches                  #  991.874 M/sec                  
+         5,100,423      branch-misses             #    0.22% of all branches        
+
+       2.359648357 seconds time elapsed
+
+       2.327570000 seconds user
+       0.032049000 seconds sys
+
+

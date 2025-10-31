@@ -28,7 +28,32 @@ Matrix matrix_multiply_const_ptr_decl(const Matrix& matrix1,
 
     /**
      * Task 1 + 2: declare constant pointers
+     * Task 1: Use __restrict__ pointer for result (FMA optimization)
+     * Task 2: Use const pointers for matrix1 and matrix2 (memory optimization)
      */
+    // Task 1: Declare result pointer as __restrict__ for FMA
+    MAT_DATATYPE* __restrict__ result_data = result.getData();
+    
+    // Task 2: Declare constant pointers for read-only matrices
+    // const MAT_DATATYPE* const means: pointer to const data, and pointer itself is const
+    const MAT_DATATYPE* const mat1_data = matrix1.getDataConst();
+    const MAT_DATATYPE* const mat2_data = matrix2.getDataConst();
+
+    // Perform matrix multiplication using pointer access
+    for (size_t i = 0; i < M; ++i)
+    {
+        for (size_t j = 0; j < N; ++j)
+        {
+            const size_t result_idx = i * N + j;
+            for (size_t k = 0; k < K; ++k)
+            {
+                // Direct pointer access with const and restrict qualifiers
+                // mat1_data[i * K + k] accesses row i, column k of matrix1
+                // mat2_data[k * N + j] accesses row k, column j of matrix2
+                result_data[result_idx] += mat1_data[i * K + k] * mat2_data[k * N + j];
+            }
+        }
+    }
 
     return result;
 }

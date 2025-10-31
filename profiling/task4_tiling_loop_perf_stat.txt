@@ -1,0 +1,20 @@
+# started on Fri Oct 31 13:53:51 2025
+
+
+ Performance counter stats for './src/tiling_loop_interchange 128 ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+          1,611.46 msec task-clock                #    0.999 CPUs utilized          
+                 4      context-switches          #    2.482 /sec                   
+                 1      cpu-migrations            #    0.621 /sec                   
+             8,562      page-faults               #    5.313 K/sec                  
+     4,623,408,754      cycles                    #    2.869 GHz                    
+    14,229,135,091      instructions              #    3.08  insn per cycle         
+     2,511,610,669      branches                  #    1.559 G/sec                  
+        12,665,657      branch-misses             #    0.50% of all branches        
+
+       1.612503919 seconds time elapsed
+
+       1.564492000 seconds user
+       0.048015000 seconds sys
+
+

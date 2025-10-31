@@ -26,8 +26,25 @@ Matrix matrix_multiply_fma(const Matrix& matrix1, const Matrix& matrix2)
     Matrix result(M, N);
 
     /**
-     * Deine a standalone variable for FMA
+     * Define a standalone variable for FMA
      */
+    // Use a standalone local variable to accumulate results
+    // The compiler can easily identify this as safe for FMA optimization
+    for (size_t i = 0; i < M; ++i)
+    {
+        for (size_t j = 0; j < N; ++j)
+        {
+            // Standalone variable: compiler knows it can't be aliased
+            MAT_DATATYPE sum = 0.0;
+            for (size_t k = 0; k < K; ++k)
+            {
+                // Accumulate in local variable - compiler will use FMA here
+                sum += matrix1(i, k) * matrix2(k, j);
+            }
+            // Assign the final sum to result after the loop
+            result(i, j) = sum;
+        }
+    }
 
     return result;
 }

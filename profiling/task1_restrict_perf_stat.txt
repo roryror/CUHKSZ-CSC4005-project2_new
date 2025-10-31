@@ -1,0 +1,20 @@
+# started on Fri Oct 31 13:53:24 2025
+
+
+ Performance counter stats for './src/fma_restrict ../matrices/matrix5.txt ../matrices/matrix6.txt':
+
+         10,714.22 msec task-clock                #    1.000 CPUs utilized          
+                20      context-switches          #    1.867 /sec                   
+                 1      cpu-migrations            #    0.093 /sec                   
+             8,332      page-faults               #  777.658 /sec                   
+    30,956,944,086      cycles                    #    2.889 GHz                    
+    47,882,551,650      instructions              #    1.55  insn per cycle         
+    10,929,008,854      branches                  #    1.020 G/sec                  
+         5,122,708      branch-misses             #    0.05% of all branches        
+
+      10.715459098 seconds time elapsed
+
+      10.687124000 seconds user
+       0.028008000 seconds sys
+
+
